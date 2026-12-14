@@ -1,0 +1,7 @@
+zone,loss_ha,forest2000_ha,area_ha,zone_name,loss_pct_of_2000_cover,share_of_all_loss_pct
+1,940.37,1450.57,2422.9,Inside OSM quarries,64.83,0.13
+2,2942.33,5614.7,11757.56,Inside OSM mining zones,52.4,0.4
+3,11790.89,18097.77,22630.73,0-500 m from a mapped mine,65.15,1.62
+4,14132.13,20849.6,25409.78,500 m-1 km,67.78,1.94
+5,141856.43,222323.62,274085.49,1-5 km,63.81,19.47
+6,556782.53,1033779.7,1314662.93,More than 5 km,53.86,76.43
